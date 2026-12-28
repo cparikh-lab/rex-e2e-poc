@@ -1,0 +1,20 @@
+{
+  "name": "rex-e2e-encryption-poc",
+  "private": true,
+  "description": "Educational proof of concept for end-to-end encryption across a blind relay, companion to How Encryption on Rex Works.",
+  "workspaces": [
+    "cli",
+    "web"
+  ],
+  "scripts": {
+    "demo": "npm run demo -w cli",
+    "test": "npm test -w cli",
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "preview": "npm run preview -w web",
+    "relay": "npm run relay -w cli"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
